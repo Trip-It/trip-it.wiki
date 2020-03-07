@@ -5,3 +5,14 @@ We used the `Flutter Launcher Icons` package which simplifies the task of updati
 Find package description here: 
 [Flutter Launcher Icons](https://pub.dev/packages/flutter_launcher_icons)
 
+## AppName
+For Android: 
+We modified `android/app/src/main/AndroidManifest.xml`, inside the `application` tag, we changed `android:label="Trip It!"`. 
+
+For IOS: 
+We modified `ios/Runner/Info.plist`, we changed 
+```
+<key>CFBundleName</key> 
+<string>Trip It!</string>
+```
+
