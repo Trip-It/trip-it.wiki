@@ -1,0 +1,6 @@
+# AppIcon
+We used the `Flutter Launcher Icons` package which simplifies the task of updating the Flutter app's launcher icon. It allows us to choose what platform we wish to update the launcher icon for and it creates all the icon files needed for all the Android and all the IOS versions.
+
+Find package description here: 
+[Flutter Launcher Icons](https://pub.dev/packages/flutter_launcher_icons)
+
