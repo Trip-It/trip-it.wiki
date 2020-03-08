@@ -16,3 +16,10 @@ We modified `ios/Runner/Info.plist`, we changed
 <string>Trip It!</string>
 ```
 
+## Map Widget
+
+To implement the `map` widget, we used the `flutter_map` package. The documentation can be found [here](https://pub.dev/packages/flutter_map). 
+
+In it's first version the widgets uses tiles requested from _mapbox.com_, where the access required an _access token_ (free of charge).
+
+Furthermore, the current implementation shows a `marker` at the coordinates of the city of Grenoble to illustrate the usage of markers.
