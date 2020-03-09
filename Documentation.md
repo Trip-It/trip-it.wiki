@@ -59,3 +59,6 @@ void delete(String path) {
 The square brackets in doc comments refer to in-scope identifiers. 
 
 If you want to you could even use [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) to format your doc comments.
+
+Here you can find [more info](https://dart.dev/guides/language/effective-dart/documentation)
+ about documentation with dart
