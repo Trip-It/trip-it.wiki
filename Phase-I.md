@@ -15,6 +15,9 @@ We modified `ios/Runner/Info.plist`, we changed
 <key>CFBundleName</key> 
 <string>Trip It!</string>
 ```
+## Drawer Widget
+To implement the `drawer` widget, we used the `drawer` Flutter class. The documentation can be found [here](https://api.flutter.dev/flutter/material/Drawer-class.html).
+We created a class whose constructor returns a Drawer with all the parameters it needed to fit the specifications.
 
 ## Map Widget
 
