@@ -12,7 +12,7 @@ Below can be found some sources of inspiration for the realisation of the About 
 The app had no name when displayed in the Task Manager for Android. Therefore we changed the `Material App` in the main by adding `title:"Trip It!"`. The documentation can be found [here](https://stackoverflow.com/questions/50615006/flutter-where-is-the-title-of-material-app-used). 
 
 ### AppBar
-The titles the `AppBar` of the screens are now centered. Use the following code to center the title in future screens:
+The titles in the `AppBar` of the screens are now centered. Use the following code to center the title in future screens:
 ```
 AppBar(
    centerTitle: true,
