@@ -21,3 +21,6 @@ AppBar(
 ```
 ##YourCards
 https://www.youtube.com/watch?v=6C5qvdUEfNc
+https://medium.com/@agungsurya/create-a-simple-animated-floatingactionbutton-in-flutter-2d24f37cfbcc
+https://inducesmile.com/google-flutter/how-to-filter-or-search-listview-in-flutter/
+https://www.youtube.com/watch?v=-EUsRa2G1zk
