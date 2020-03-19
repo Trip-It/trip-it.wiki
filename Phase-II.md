@@ -19,7 +19,16 @@ AppBar(
    title: Text("centered Title"),
 ),
 ```
-##YourCards
+
+## PreferencesScreen
+The preferences screen uses the following widgets, which have been created in order to build the screen:
+* `DropdownWidget`: Widget implementing a dropdown menu, using `DropdownButton` class [documentation](https://api.flutter.dev/flutter/material/DropdownButton-class.html)
+* `ChargeSliderWidget`: Widget implementing a slider, using `FluidSlider` class [package](https://pub.dev/packages/flutter_fluid_slider)
+* `CheckboxOptionsWidget`: Widget implemeting a row containing a checkbox and text, using `CheckboxListTile` class [documentation](https://api.flutter.dev/flutter/material/CheckboxListTile-class.html)
+* `SwitchOptionsWidget`: Widget implementing a row containing two options and a switch in between which uses `Switch` class [documentation](https://api.flutter.dev/flutter/material/Switch-class.html)
+
+
+## YourCards
 https://www.youtube.com/watch?v=6C5qvdUEfNc
 https://medium.com/@agungsurya/create-a-simple-animated-floatingactionbutton-in-flutter-2d24f37cfbcc
 https://inducesmile.com/google-flutter/how-to-filter-or-search-listview-in-flutter/
