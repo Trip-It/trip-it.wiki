@@ -6,7 +6,7 @@ The following section briefly explains the workflow used throughout the _Trip it
 
 The following steps should be followed for each ticket you work on.
 1. Create a **new branch** for each **feature** (if you are working on the same feature, but a different ticket, use the already existing feature branch).Please `checkout development` and create a branch from there.
-2. _commit_ and _push_ your work only to the feature branch in question. Create commits for each major step, do not commit all your work in one single commit, try to divide it.
+2. _commit_ and _push_ your work only to the feature branch in question. Create commits for each major step, do not commit all your work in one single commit, try to divide it (divide and conquer ;) ).
 3. Once finished with the work create a **pull request**. This will be used to merge the changes into the `develop` branch. Create the pull request using the github webinterface and describe the content of the commits included in the pull request.
 
 ## git commands (command line)
