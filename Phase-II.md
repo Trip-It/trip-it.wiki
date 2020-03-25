@@ -32,7 +32,7 @@ The preferences screen uses the following widgets, which have been created in or
 The `Your Cards` screen uses the following widgets, which have been created in order to build the screen: 
 * `SearchBarCards`: Widget implementing a search bar, using `TextField` class with a `controller` which will take care of the filtering part
 * `CardList`: Widget implementing a horizontal listview of the cards (names and pictures) stored in a database. For now the database is just two arrays in the `CardList` widget, but once the Database Manager will be ready, the widget will be updated accordingly
-
+* `FloatingActionButton`: Widget implementing a flotation button that links to the `Add Cards` screen, using `Navigator`
 
 Below can be found some sources of inspiration for the realisation of the MyCards Screen: 
 *  [Horizontal ListView](https://www.youtube.com/watch?v=6C5qvdUEfNc) 
