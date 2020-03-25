@@ -29,7 +29,13 @@ The preferences screen uses the following widgets, which have been created in or
 
 
 ## YourCards
-https://www.youtube.com/watch?v=6C5qvdUEfNc
-https://medium.com/@agungsurya/create-a-simple-animated-floatingactionbutton-in-flutter-2d24f37cfbcc
-https://inducesmile.com/google-flutter/how-to-filter-or-search-listview-in-flutter/
-https://www.youtube.com/watch?v=-EUsRa2G1zk
+The `Your Cards` screen uses the following widgets, which have been created in order to build the screen: 
+* `SearchBarCards`: Widget implementing a search bar, using `TextField` class with a `controller` which will take care of the filtering part
+* `CardList`: Widget implementing a horizontal listview of the cards (names and pictures) stored in a database. For now the database is just two arrays in the `CardList` widget, but once the Database Manager will be ready, the widget will be updated accordingly
+
+
+Below can be found some sources of inspiration for the realisation of the MyCards Screen: 
+*  [Horizontal ListView](https://www.youtube.com/watch?v=6C5qvdUEfNc) 
+*  [Floating Action Button](https://medium.com/@agungsurya/create-a-simple-animated-floatingactionbutton-in-flutter-2d24f37cfbcc)
+*  [Search/Filter from a Database 1](https://inducesmile.com/google-flutter/how-to-filter-or-search-listview-in-flutter/)
+*  [Search/Filter from a Database 2](https://www.youtube.com/watch?v=-EUsRa2G1zk)
