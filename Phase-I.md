@@ -26,3 +26,11 @@ To implement the `map` widget, we used the `flutter_map` package. The documentat
 In it's first version the widgets uses tiles requested from _mapbox.com_, where the access required an _access token_ (free of charge).
 
 Furthermore, the current implementation shows a `marker` at the coordinates of the city of Grenoble to illustrate the usage of markers.
+
+## Search Bar Widget
+
+To implement the search bar widget, we used the mapbox_search_flutter package. The documentation can be found [here](https://pub.dev/packages/mapbox_search_flutter).
+
+This widget too uses tiles requested from mapbox.com, where the access required an access token (free of charge).
+
+It can give the coordinates of the selected place, next is to implement what to do after selecting a place, and use these coordinates to update the map position.
