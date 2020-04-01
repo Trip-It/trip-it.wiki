@@ -31,7 +31,8 @@ The preferences screen uses the following widgets, which have been created in or
 ## YourCards
 The `Your Cards` screen uses the following widgets, which have been created in order to build the screen: 
 * `SearchBarCards`: Widget implementing a search bar, using `TextField` class with a `controller` which will take care of the filtering part
-* `CardList`: Widget implementing a horizontal listview of the cards (names and pictures) stored in a database. For now the database is just two arrays in the `CardList` widget, but once the Database Manager will be ready, the widget will be updated accordingly
+* `CardList`: Widget implementing a horizontal listview of the cards (names and pictures) stored in a database. For now the database is just three arrays in the `CardList` widget, but once the Database Manager will be ready, the widget will be updated accordingly
+The text of each card is a hyperlink that launches the URL corresponding to the card [documentation](https://stackoverflow.com/questions/43583411/how-to-create-a-hyperlink-in-flutter-widget)
 * `FloatingActionButton`: Widget implementing a flotation button that links to the `Add Cards` screen, using `Navigator`
 
 Below can be found some sources of inspiration for the realisation of the MyCards Screen: 
