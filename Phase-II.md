@@ -6,6 +6,10 @@ Below can be found some sources of inspiration for the realisation of the About 
 *  [About lists](https://pusher.com/tutorials/flutter-listviews) 
 *  [About expandable cards](https://stackoverflow.com/questions/54986328/how-to-make-expandable-card)
 
+## AddProfileScreen
+To design this screen, we used the `Column` class with a few `Container` for the picture, the two text fields and the save button.
+
+
 ## Naming 
 
 ### Task manager
