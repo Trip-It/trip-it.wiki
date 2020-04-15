@@ -9,6 +9,12 @@ Below can be found some sources of inspiration for the realisation of the About 
 ## AddProfileScreen
 To design this screen, we used the `Column` class with a few `Container` for the picture, the two text fields and the save button.
 
+Here are the main classes which have been used :
+- `RawMaterialButton` for the picture button, documentation [here](https://api.flutter.dev/flutter/material/RawMaterialButton-class.html),
+- `CircleAvatar` for the picture image, documentation [here](https://api.flutter.dev/flutter/material/CircleAvatar-class.html),
+- `TextField` for the text fields, documentation [here](https://api.flutter.dev/flutter/material/TextField-class.html),
+- `RaisedButton` for the save button, documentation [here](https://api.flutter.dev/flutter/material/RaisedButton-class.html),
+- `ButtonTheme` to adapt the size of the save button documentation [here](https://api.flutter.dev/flutter/material/ButtonTheme-class.html).
 
 ## Naming 
 
