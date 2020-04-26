@@ -46,7 +46,7 @@ Please document your code, so that it remains understandable for yourself and ot
 
 Dart provides another handy feature, **dartdoc**, which parses specially formatted comments into documentation. This documentation can be used, for example when using a `widget` in a `screen` class, to make sure whoever uses it gets which arguments the constructor needs, what the widget does and so on.
 
-In order to use it you should use `///``comments (JavaDoc Style `/** ... */` is also supported but **dartdoc** is preferred). Here is an example on how to use it correctly:
+In order to use it you should use `///` comments (JavaDoc Style `/** ... */` is also supported but **dartdoc** is preferred). Here is an example on how to use it correctly:
 ```
 /// Deletes the file at [path].
 ///
