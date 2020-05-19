@@ -20,4 +20,4 @@ The Communication Manager is a class that is using the FlutterBlue-library to co
 ### OBD Database
 The OBD Database is there for saving the real data from the Data in order to evaluate them afterwards.
 ### OBD Data Interpreter
-The Data Interpreter is interpreting the read data as it is only given as binary/hexadecimal data. Therefore, the protocols of the cars need to be interpreted and "translated". This is a complex part, as every car is having a different protocol. 
+The Data Interpreter is interpreting the read data as it is only given as binary/hexadecimal data. Therefore, the protocols of the cars need to be interpreted and "translated". This is a complex part, as every car is having a different protocol. The data is received encoded and needs to be decoded into the car state, which is containing a time stamp, speed, state of charge and state of health. It can be adapted individually. Unfortunately, the translation itself is not yet implemented. 
